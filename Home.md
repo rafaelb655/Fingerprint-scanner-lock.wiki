@@ -30,8 +30,14 @@ A five minute demonstration of the project was created
 # Status as of 11/14/2024
 A 10 minute presentation was created to give insight on the progress of the project
 * The demonstration entails an overview of the continuous progress and improvements that have been made since the commencement of the project
-* An improved version of the first prototype has been created, furthering the project into its final stages  
-   
- 
-
+* An improved version of the first prototype has been created, furthering the project into its final stages.
+# Status as of 11/19/2024
+An enhancement was made to the system to enable it to detect the presence of a person in front of the PIR sensor. If motion is detected, the system will automatically activate.
+# Status as of 11/26/2024
+A battery was added to the system to provide power, eliminating the need to connect the microcontroller to a ln external device.
+# Status as of 12/07/2024
+To prepare for the final product presentation, the mechanical components of the system were assembled. This involved using a wooden plank, a metal sliding lock mechanism, and a metal piece attached to the servo motor. These elements were configured to enable the servo motor to open and close the sliding lock.
+* The code was fine-tuned to ensure the servo motor moved precisely to the correct angles required for opening and closing the lock.
+# Status as of 12/10/2024
+We presented our final product, highlighting the development process and outlining potential future enhancements to further improve its functionality.
 
